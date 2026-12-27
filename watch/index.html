@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#155846">
+  <meta name="description" content="Follow ten panels from a $168 estimate to a verified $84 cutting plan. Watch the Offcut demo with English narration, chapters and a searchable transcript.">
+  <title>Offcut · Cut planning walkthrough</title>
+  <link rel="icon" href="../site/mark.svg">
+  <style>
+
+*{box-sizing:border-box}
+body,h1,h2,p{margin:0}
+body{color:var(--ink);background:var(--page);font-size:16px;line-height:1.5}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit;color:inherit}
+a:focus-visible,input:focus-visible,summary:focus-visible,video:focus-visible{outline:3px solid var(--focus);outline-offset:4px}
+.shell{width:min(92%,1250px);margin:auto}
+header .shell,.brand,.actions,.cta,.intro,.meta,.downloads,.downloads a,.colophon,.credits,.facts,summary,.find,.tab,.chapter,.line,.playhead{display:flex;align-items:center}
+header .shell,.intro,.meta,summary,.find,.colophon{justify-content:space-between}
+header .shell{height:72px;gap:12px}
+.brand{gap:8px;line-height:1;white-space:nowrap}
+.brand img{width:36px;height:36px}
+.actions{gap:26px}
+.actions a,.downloads a{font-size:14px;font-weight:600}
+.cta{gap:16px;min-height:42px;padding:0 18px;white-space:nowrap}
+.cta svg,.downloads svg,.tab svg,.chapter svg{width:17px;height:17px;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;fill:none;flex:none}
+.repo:hover,.colophon a:hover,.downloads a:hover{text-decoration:underline;text-underline-offset:4px}
+.intro{gap:24px;margin:29px 0 24px}
+h1{line-height:1.06;text-wrap:balance}
+.intro p{margin-top:10px;color:var(--muted);font-size:16px}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) clamp(265px,25%,320px);gap:22px;align-items:stretch}
+.screen{aspect-ratio:16/9;overflow:hidden;background:#101c1c;align-self:center;min-width:0}
+video{display:block;width:100%;height:100%;object-fit:contain;scroll-margin-block:14px}
+.chapters{display:flex;flex-direction:column;min-width:0}
+.chapter{gap:15px;flex:1;padding:9px 0;line-height:1.3;font-weight:550;font-size:15px}
+.chapter span{flex:1}
+.chapter svg{opacity:0}
+.chapter:hover svg,.chapter[aria-current=true] svg{opacity:1}
+time,.clock,.find span{font:500 13px/1.25 var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+.meta{gap:18px;margin:16px 0 20px;flex-wrap:wrap}
+.downloads{gap:22px}
+.downloads a,.tab{gap:7px}
+.meta p,.colophon{font-size:14px;color:var(--muted)}
+details{background:var(--paper)}
+summary{list-style:none;cursor:pointer;gap:12px;padding:15px 20px;font-size:17px;font-weight:650}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';font:400 23px/1 var(--mono)}
+details[open] summary:after{content:'−'}
+.find{padding:0 20px 14px;gap:12px}
+.find input{width:min(100%,380px);min-width:0;border:1px solid var(--edge);border-radius:5px;background:white;padding:8px 12px;font-size:16px}
+.find span{color:var(--muted)}
+.line{gap:24px;align-items:baseline;border-top:1px solid var(--edge);padding:13px 20px;line-height:1.5}
+.line[hidden]{display:none}
+.line span{flex:1}
+.line:hover,.line[aria-current=true]{background:var(--wash)}
+.line time{color:var(--accent)}
+.colophon{padding:19px 0 30px;gap:15px;flex-wrap:wrap}
+.credits{gap:20px;flex-wrap:wrap}
+.colophon a{font-weight:550;color:var(--accent)}
+.error{margin:12px auto;font-weight:600;color:#9d3120}
+@media(max-width:1060px) and (min-width:861px){
+ .stage{gap:14px;grid-template-columns:minmax(0,1fr) 248px}
+ .chapter{font-size:14px;padding:6px 0;gap:10px}
+ .intro{margin:24px 0 20px}
+}
+@media(max-width:860px){
+ .shell{width:min(92%,720px)}
+ header .shell{height:65px}
+ .intro{margin:24px 0 20px}
+ .stage{grid-template-columns:1fr;gap:17px}
+ .chapters{display:grid;grid-template-columns:1fr 1fr;column-gap:18px}
+ .chapters h2{grid-column:1/-1}
+ .chapter{min-height:44px}
+ .intro p{font-size:15px}
+ .meta{gap:12px}
+}
+@media(max-width:650px){
+ header .shell{height:62px}
+ .brand img{width:30px;height:30px}
+ .actions{gap:12px}
+ .actions a{font-size:13px}
+ .cta{min-height:38px;padding-inline:12px;gap:7px}
+ .intro{display:block;margin:21px 0 17px}
+ .intro p{margin-top:8px}
+ .stage{gap:13px}
+ .chapters{display:flex}
+ .chapter{min-height:44px;padding-block:9px}
+ .downloads{gap:18px}
+ .downloads a{font-size:13px}
+ .meta{margin:14px 0}
+ .meta p,.colophon{font-size:13px}
+ summary,.line{padding:13px 14px}
+ .line{gap:14px;font-size:15px}
+ .find{padding:0 14px 14px}
+ .colophon{padding-bottom:25px;gap:10px}
+ .credits{gap:14px}
+}
+@media(max-width:450px){.repo{display:none}.credits{gap:13px}.brand{gap:5px}}
+
+
+:root{
+ --ink:#1c332b;--pine:#155846;--muted:#54675d;--page:#f5f4ee;--paper:#fffefa;--edge:#d7dfd6;
+ --focus:#b34a21;--accent:#155846;--wash:#e6f0e5;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+ font-family:"Helvetica Neue",Arial,sans-serif;
+}
+header{background:#fbfaf6;border-bottom:1px solid var(--edge)}
+.brand{font-size:27px;letter-spacing:-1.4px;font-weight:720}
+.brand span{border-left:1px solid #cdd5ce;margin-left:11px;padding:5px 0 5px 17px;color:var(--muted);font-size:15px;letter-spacing:0;font-weight:450}
+.cta{color:#fff;background:var(--pine);border-radius:8px}
+.cta:hover{background:#0b4133}
+h1{font:500 clamp(36px,3.6vw,55px)/1.06 Georgia,"Times New Roman",serif;letter-spacing:-1.7px}
+h1 em{color:var(--pine)}
+.facts{gap:17px;font:500 31px/1 Georgia,serif;white-space:nowrap;color:var(--pine)}
+.facts small{font:500 12px/1.2 var(--mono);color:var(--muted);display:block;margin-bottom:7px}
+.facts svg{width:34px;stroke:#81958a;fill:none;stroke-width:1.3;align-self:flex-end;margin-bottom:3px}
+.facts strong{font-weight:500;background:linear-gradient(transparent 62%,#d6ed97 62%)}
+.screen{border:1px solid #d2dacf;border-radius:13px}
+.chapters{background:var(--paper);border:1px solid var(--edge);border-radius:13px;padding:8px}
+.chapters h2{display:flex;justify-content:space-between;align-items:center;font-size:18px;padding:9px 12px 13px;border-bottom:1px solid var(--edge);margin:0 0 5px}
+.clock{font-size:13px;color:var(--muted)}
+.chapter{border-radius:7px;padding-inline:12px}
+.chapter time{color:var(--muted)}
+.chapter:hover{background:#f1f5ee}
+.chapter[aria-current=true]{background:var(--wash);color:var(--pine);font-weight:650}
+.chapter[aria-current=true] time{color:var(--pine)}
+.downloads a{color:var(--pine)}
+details{border:1px solid var(--edge);border-radius:11px;overflow:hidden}
+@media(max-width:1060px) and (min-width:861px){
+ .chapters{padding:6px}
+ .chapters h2{font-size:16px;padding:5px 10px 9px}
+ .chapter{padding:5px 10px}
+}
+@media(max-width:950px){.facts{display:none}}
+@media(max-width:650px){.brand span{display:none}.brand{font-size:23px}h1{font-size:clamp(32px,8.5vw,43px);letter-spacing:-1.2px}}
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="shell">
+      <a class="brand" href="../site/"><img src="../site/mark.svg" alt="">Offcut <span>Planner demo</span></a>
+      <nav class="actions" aria-label="Project">
+        <a class="repo" href="https://github.com/Dewforest/offcut-network">GitHub</a>
+        <a class="cta" href="../site/">Open planner<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell">
+    <div class="intro">
+      <div><h1>Can the rack save <em>one sheet?</em></h1><p>Follow ten panels from a $168 estimate to a verified $84 cutting plan.</p></div>
+      <div class="facts" aria-label="New sheet cost"><div><small>BUY FRESH</small>$168</div><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></svg><div><small>USE OFFCUTS</small><strong>$84</strong></div></div>
+    </div>
+    <div class="stage">
+      <div class="screen">
+        <video controls playsinline preload="metadata" poster="poster.jpg" width="1600" height="900"
+          aria-label="Offcut demo with English narration and open captions" aria-describedby="credit"
+          src="Offcut-narrated.mp4">
+          <a href="Offcut-narrated.mp4">Download the video</a>
+        </video>
+      </div>
+      <nav class="chapters" aria-label="Play from a chapter">
+        <h2>Chapters <span class="clock">1:37</span></h2>
+        <a class="chapter" href="#t=0" data-time="0" aria-current="true">
+          <time datetime="PT0S">00:00</time><span>Ten panels</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
+        <a class="chapter" href="#t=10.082" data-time="10.082">
+          <time datetime="PT10.082S">00:10</time><span>Ask the local model</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
+        <a class="chapter" href="#t=21.587" data-time="21.587">
+          <time datetime="PT21.587S">00:21</time><span>Test a short offcut</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
+        <a class="chapter" href="#t=37.593" data-time="37.593">
+          <time datetime="PT37.593S">00:37</time><span>Save one sheet</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
+        <a class="chapter" href="#t=47.594" data-time="47.594">
+          <time datetime="PT47.594S">00:47</time><span>Check all 17 cuts</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
+        <a class="chapter" href="#t=59.596" data-time="59.596">
+          <time datetime="PT59.596S">00:59</time><span>Export the cut list</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
+        <a class="chapter" href="#t=71.097" data-time="71.097">
+          <time datetime="PT71.097S">01:11</time><span>Quote four shelves</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
+        <a class="chapter" href="#t=86.6" data-time="86.6">
+          <time datetime="PT86.6S">01:26</time><span>Back at the bench</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
+      </nav>
+    </div>
+    <p class="error" role="alert" hidden>Use the video controls to start playback or <a href="Offcut-narrated.mp4" download>download the MP4</a>.</p>
+    <div class="meta">
+      <div class="downloads">
+        <a href="Offcut-narrated.mp4" download><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download MP4</a>
+        <a href="Offcut-narrated.en.srt" download><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>English SRT</a>
+      </div>
+      <p id="credit">Sample project. Costs count new sheets only. AI-generated English narration by OpenAI Sound.</p>
+    </div>
+    <details id="transcript">
+      <summary><span class="tab"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v14H3zM7 10h4m3 0h3M7 14h10"/></svg>English transcript</span></summary>
+      <div class="find">
+        <input type="search" aria-label="Search the transcript" id="search" placeholder="Search the cut plan…" autocomplete="off">
+        <span id="count" role="status">18 lines</span>
+      </div>
+      <nav aria-label="Play from a transcript line">
+        <a class="line" href="#t=0" data-time="0" aria-current="true">
+          <time datetime="PT0S">00:00</time><span>Can the scraps on this rack save you $84?</span></a>
+        <a class="line" href="#t=5.081" data-time="5.081">
+          <time datetime="PT5.081S">00:05</time><span>Click a side panel. Each one’s 640 mm long.</span></a>
+        <a class="line" href="#t=10.082" data-time="10.082">
+          <time datetime="PT10.082S">00:10</time><span>Ask the local model what a new sheet costs.</span></a>
+        <a class="line" href="#t=14.584" data-time="14.584">
+          <time datetime="PT14.584S">00:14</time><span>It reads the job. $84 a sheet, so two sheets cost $168.</span></a>
+        <a class="line" href="#t=21.587" data-time="21.587">
+          <time datetime="PT21.587S">00:21</time><span>Now compare the scraps. The saw takes 3 mm with every cut.</span></a>
+        <a class="line" href="#t=27.088" data-time="27.088">
+          <time datetime="PT27.088S">00:27</time><span>Start with a piece that’s 1,200 mm wide.</span></a>
+        <a class="line" href="#t=32.591" data-time="32.591">
+          <time datetime="PT32.591S">00:32</time><span>Too short for both sides. You still need two sheets.</span></a>
+        <a class="line" href="#t=37.593" data-time="37.593">
+          <time datetime="PT37.593S">00:37</time><span>Try 1,320 mm. Now both sides fit.</span></a>
+        <a class="line" href="#t=42.592" data-time="42.592">
+          <time datetime="PT42.592S">00:42</time><span>That’s one less sheet to buy. You save $84.</span></a>
+        <a class="line" href="#t=47.594" data-time="47.594">
+          <time datetime="PT47.594S">00:47</time><span>Before you approve, one agent compares layouts. Another checks all 17 cuts.</span></a>
+        <a class="line" href="#t=54.094" data-time="54.094">
+          <time datetime="PT54.094S">00:54</time><span>Both sides go on the first scrap. The dividers go on the second.</span></a>
+        <a class="line" href="#t=59.596" data-time="59.596">
+          <time datetime="PT59.596S">00:59</time><span>Step through the cuts. Each one shows which edge to measure from, and what to keep.</span></a>
+        <a class="line" href="#t=65.596" data-time="65.596">
+          <time datetime="PT65.596S">01:05</time><span>Print the layout, export a cut list, or download the plan for verification.</span></a>
+        <a class="line" href="#t=71.097" data-time="71.097">
+          <time datetime="PT71.097S">01:11</time><span>A partner store can request a quote without seeing the rest of the workshop.</span></a>
+        <a class="line" href="#t=76.597" data-time="76.597">
+          <time datetime="PT76.597S">01:16</time><span>With one leftover piece, four shelves cost $38.</span></a>
+        <a class="line" href="#t=81.599" data-time="81.599">
+          <time datetime="PT81.599S">01:21</time><span>Take it away, and the price doubles to $76.</span></a>
+        <a class="line" href="#t=86.6" data-time="86.6">
+          <time datetime="PT86.6S">01:26</time><span>Back in the shop, all ten panels still fit. Just one new sheet.</span></a>
+        <a class="line" href="#t=92.602" data-time="92.602">
+          <time datetime="PT92.602S">01:32</time><span>That’s Offcut. Check the rack before you order.</span></a>
+      </nav>
+    </details>
+    <footer class="colophon">
+      <span>The recording shows an earlier chat window. The planner now opens chat above the layout.</span>
+      <nav class="credits" aria-label="Recording sources">
+        <a href="../submission/Offcut-demo.mp4">Original recording</a>
+        <a href="https://github.com/Dewforest/offcut-network">GitHub repository</a>
+      </nav>
+    </footer>
+  </main>
+  <script>
+
+const film = document.querySelector('video');
+if (location.protocol === 'file:') {
+  for (const link of document.querySelectorAll('.cta, .brand')) link.href += 'index.html';
+  // Local files are already on disk. Chromium opens file URLs instead of downloading them.
+  for (const link of document.querySelectorAll('.downloads a')) {
+    link.removeAttribute('download');
+    link.target = '_blank';
+    link.rel = 'noopener';
+    link.title = 'Open the file from this folder';
+    link.lastChild.textContent = link.href.endsWith('.mp4') ? 'Open local MP4' : 'Open local SRT';
+  }
+}
+const chapters = [...document.querySelectorAll('.chapter')];
+const lines = [...document.querySelectorAll('.line')];
+const search = document.querySelector('#search');
+const error = document.querySelector('.error');
+let requested = null;
+
+function highlight(group, time) {
+  let active = group[0];
+  for (const link of group) {
+    if (Number(link.dataset.time) > time) break;
+    active = link;
+  }
+  for (const link of group) {
+    if (link === active) link.setAttribute('aria-current', 'true');
+    else link.removeAttribute('aria-current');
+  }
+}
+function sync() {
+  highlight(chapters, film.currentTime);
+  highlight(lines, film.currentTime);
+}
+function seek(seconds) {
+  if (!film.readyState) {
+    requested = seconds;
+    return;
+  }
+  film.currentTime = Math.min(seconds, film.duration);
+  sync();
+}
+function deepLink() {
+  const found = /^#t=(\d+(?:\.\d+)?)$/.exec(location.hash);
+  if (!found) return;
+  const target = Number(found[1]);
+  if (Number.isFinite(target) && Math.abs(film.currentTime-target) > 0.1) seek(target);
+}
+film.addEventListener('loadedmetadata', () => {
+  if (requested !== null) seek(requested);
+  else deepLink();
+});
+film.addEventListener('timeupdate', sync);
+film.addEventListener('seeked', sync);
+film.addEventListener('playing', () => {error.hidden = true;});
+film.addEventListener('error', () => {error.hidden = false;});
+window.addEventListener('hashchange', deepLink);
+for (const link of [...chapters, ...lines]) {
+  link.addEventListener('click', event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    seek(Number(link.dataset.time));
+    const rect = film.getBoundingClientRect();
+    if (rect.top < 0 || rect.bottom > window.innerHeight) film.scrollIntoView({block:'nearest'});
+    film.play().catch(reason => {
+      if (reason.name !== 'AbortError') error.hidden = false;
+    });
+  });
+}
+search.addEventListener('input', () => {
+  const query = search.value.trim().toLowerCase();
+  let hits = 0;
+  for (const line of lines) {
+    line.hidden = !line.textContent.toLowerCase().includes(query);
+    if (!line.hidden) hits++;
+  }
+  document.querySelector('#count').textContent = hits + (hits === 1 ? ' line' : ' lines');
+});
+sync();
+if (film.readyState) deepLink();
+if (film.error) error.hidden = false;
+  </script>
+</body>
+</html>

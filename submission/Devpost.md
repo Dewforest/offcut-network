@@ -2,7 +2,7 @@
 
 **A browser agent that checks the scrap rack before you buy another sheet.**
 
-[Open Offcut](https://dewforest.github.io/offcut-network/site/) · [Watch the demo on YouTube](https://www.youtube.com/watch?v=ilf_7y20N6Q) · [Source](https://github.com/Dewforest/offcut-network) · [Partner demo](https://dewforest.github.io/offcut-network/site/partner/) · [Reusable client](https://github.com/Dewforest/offcut-network/blob/main/site/partner/client.js)
+[Open Offcut](https://dewforest.github.io/offcut-network/site/) · [Narrated demo and transcript](https://dewforest.github.io/offcut-network/watch/) · [YouTube with captions](https://www.youtube.com/watch?v=ilf_7y20N6Q) · [Source](https://github.com/Dewforest/offcut-network) · [Partner demo](https://dewforest.github.io/offcut-network/site/partner/) · [Reusable client](https://github.com/Dewforest/offcut-network/blob/main/site/partner/client.js)
 
 ## Inspiration
 
@@ -34,7 +34,7 @@ A small local model initially confused a panel width with a sheet width. The job
 4. Open the [partner demo](https://dewforest.github.io/offcut-network/site/partner/), request a quote, clear the remnant and request another quote.
 5. Optional model test. Choose **Ask agent**, set up a tool-capable provider, then ask “What are the exact current dimensions and prices of one new sheet in my current workshop job? Use the website_read_job tool before answering.”
 
-The recording shows the original chat dialog. The published version opens chat above the planner and keeps it open when saving model settings.
+The demo uses real browser footage. The narration is AI-generated. The recording shows the original chat dialog. The published version opens chat above the planner and keeps it open when saving model settings.
 
 ## Built with
 

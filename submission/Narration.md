@@ -1,6 +1,6 @@
 # Offcut · English voiceover
 
-The 97-second screen recording contains burned-in English captions. It has no audio. The following text is a reading guide for the entrant. Record in your own words before uploading. Use the separate [SRT file](Offcut.en.srt) if you also want an accessible caption track.
+The [narrated edition](https://dewforest.github.io/offcut-network/watch/) has synthetic English speech and its own [transcript](../watch/Offcut-narrated.en.srt). The guide below is for recording a personal version over the [original silent MP4](Offcut-demo.mp4) with its [original captions](Offcut.en.srt).
 
 | Time | Scene | Suggested narration |
 | --- | --- | --- |

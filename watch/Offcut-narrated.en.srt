@@ -1,0 +1,82 @@
+1
+00:00:00,000 --> 00:00:05,081
+Can the scraps on this rack save you $84?
+
+2
+00:00:05,081 --> 00:00:10,082
+Click a side panel. Each one’s 640 mm long.
+
+3
+00:00:10,082 --> 00:00:14,584
+Ask the local model what a new sheet costs.
+
+4
+00:00:14,584 --> 00:00:21,587
+It reads the job. $84 a sheet, so two
+sheets cost $168.
+
+5
+00:00:21,587 --> 00:00:27,088
+Now compare the scraps. The saw takes 3 mm
+with every cut.
+
+6
+00:00:27,088 --> 00:00:32,591
+Start with a piece that’s 1,200 mm wide.
+
+7
+00:00:32,591 --> 00:00:37,593
+Too short for both sides. You still need
+two sheets.
+
+8
+00:00:37,593 --> 00:00:42,592
+Try 1,320 mm. Now both sides fit.
+
+9
+00:00:42,592 --> 00:00:47,594
+That’s one less sheet to buy. You save $84.
+
+10
+00:00:47,594 --> 00:00:54,094
+Before you approve, one agent compares
+layouts. Another checks all 17 cuts.
+
+11
+00:00:54,094 --> 00:00:59,596
+Both sides go on the first scrap. The
+dividers go on the second.
+
+12
+00:00:59,596 --> 00:01:05,596
+Step through the cuts. Each one shows which
+edge to measure from, and what to keep.
+
+13
+00:01:05,596 --> 00:01:11,097
+Print the layout, export a cut list, or
+download the plan for verification.
+
+14
+00:01:11,097 --> 00:01:16,597
+A partner store can request a quote without
+seeing the rest of the workshop.
+
+15
+00:01:16,597 --> 00:01:21,599
+With one leftover piece, four shelves cost
+$38.
+
+16
+00:01:21,599 --> 00:01:26,600
+Take it away, and the price doubles to $76.
+
+17
+00:01:26,600 --> 00:01:32,602
+Back in the shop, all ten panels still fit.
+Just one new sheet.
+
+18
+00:01:32,602 --> 00:01:37,040
+That’s Offcut. Check the rack before you
+order.
