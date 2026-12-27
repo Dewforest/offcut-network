@@ -8,6 +8,11 @@
   <title>Offcut · Cut planner</title>
   <link rel="icon" href="./mark.svg">
   <link rel="stylesheet" href="./style.css">
+  <link rel="modulepreload" href="./runtime/index.js">
+  <link rel="modulepreload" href="./runtime/engine.js">
+  <link rel="modulepreload" href="./runtime/ui.js">
+  <link rel="modulepreload" href="./runtime/runner.js">
+  <link rel="modulepreload" href="./site-actions.js">
 </head>
 <body>
   <header class="nav">
@@ -16,7 +21,7 @@
       <span class="divider"></span><span class="tagline">Cut planner</span>
       <nav>
         <button class="plain" id="guide" aria-label="How it works"><i data-icon="info"></i><span>How it works</span></button>
-        <button class="subtle" id="ask" aria-controls="assistant"><i data-icon="chat"></i>Ask agent</button>
+        <button class="subtle" id="ask" aria-controls="assistant" aria-haspopup="dialog" aria-busy="true" disabled><i data-icon="chat"></i><span aria-live="polite">Loading chat…</span></button>
         <button class="solid" id="export"><i data-icon="export"></i>Export <span>plan</span></button>
       </nav>
     </div>
@@ -56,5 +61,6 @@
   </dialog>
   <div role="status" id="toast" hidden></div>
   <script type="module" src="./app.js"></script>
+  <script type="module" id="chat-module" src="./chat.js"></script>
 </body>
 </html>

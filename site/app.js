@@ -7,6 +7,7 @@ import { diagram, packet, lineText } from './map.js';
 const edit = el('#edit');
 const approval = el('#approval');
 const assistant = el('#assistant');
+const ask = el('#ask');
 const active = (yes) => yes?' class="active" aria-pressed="true"':' aria-pressed="false"';
 const close = '<button type="button" class="square plain" aria-label="Close" data-close>'+icon('close')+'</button>';
 let plan, boardIndex=0, step=null, selected=null, timer;
@@ -287,7 +288,7 @@ function exportPlan() {
 }
 
 document.querySelectorAll('[data-icon]').forEach(i=>i.outerHTML=icon(i.dataset.icon));
-el('#ask').onclick=()=>assistant.showModal();
+ask.onclick=()=>assistant.showModal();
 el('#close-agent').onclick=()=>assistant.close();
 el('#export').onclick=exportPlan;
 el('#reset').onclick=()=>show('Restore the sample?','<p>This replaces this tab’s project and saved offcuts.</p>',
@@ -300,11 +301,27 @@ el('#guide').onclick=()=>show('How Offcut works',
 changes.addEventListener('change',draw);
 draw();
 
-try {
-  const {boot}=await import('./runtime/index.js');
-  const {engine}=await boot('#agent-app',{originUrl:new URL('./',import.meta.url).href});
+// The planner works while the optional agent and its published actions load.
+// Enable chat only after the model settings, editor and review handler exist.
+export function enableChat(engine) {
   checkIdentity(engine.top);
   engine.onActionConfirm=items=>review(items);
-} catch(error) {
-  el('#agent-app').textContent='The agent runtime could not load. '+error.message;
+  ask.querySelector('span').textContent='Ask agent';
+  ask.removeAttribute('aria-busy');
+  ask.disabled=false;
 }
+
+export function chatUnavailable(reason) {
+  const host=el('#agent-app');
+  const message=document.createElement('p');
+  message.textContent='Chat could not load. '+reason+' You can still plan and export cuts.';
+  const reload=document.createElement('button');
+  reload.className='subtle';
+  reload.textContent='Reload page';
+  reload.onclick=()=>location.reload();
+  host.replaceChildren(message,reload);
+  ask.querySelector('span').textContent='Chat unavailable';
+  ask.removeAttribute('aria-busy');
+  ask.disabled=false;
+}
+el('#chat-module').addEventListener('error',()=>chatUnavailable('Check your connection.'));
