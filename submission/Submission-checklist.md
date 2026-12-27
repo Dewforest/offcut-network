@@ -19,6 +19,6 @@
 
 The [challenge page under What to Submit](https://cognizant-agenticweb.devpost.com/) requires the entrant to explain the project and excludes AI-generated explanations. Section 4 of the [official rules](https://cognizant-agenticweb.devpost.com/rules) recommends an entrant explanation. Section 11 gives the official rules priority in a conflict and calls for written clarification before the deadline if a term is unclear.
 
-1. Keep the existing [YouTube video](https://www.youtube.com/watch?v=u01nG0tgQDg) and [captioned player](https://dewforest.github.io/offcut-network/watch/) as previews only. Both use synthetic speech.
+1. Keep the existing [YouTube video](https://www.youtube.com/watch?v=xyQgdUwldIM) and [captioned player](https://dewforest.github.io/offcut-network/watch/) as previews only. Both use synthetic speech.
 2. Record a personal explanation in your own words over the [silent browser recording](Offcut-demo.mp4) or capture a fresh walkthrough. Use the [scene guide](Narration.md) for timing. Keep the video under two minutes and check rights to all visible and audible material.
 3. Upload the entrant-narrated version to YouTube as **Public**. Replace any preview URL in the Devpost draft with this new URL. Verify playback, embedding, the website and at least one screenshot while signed out before submitting.
