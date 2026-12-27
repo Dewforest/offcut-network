@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shelf kit · Offcut partner demo</title>
+  <link rel="icon" href="../mark.svg">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="partner.css">
+</head>
+<body>
+  <header class="nav"><div class="wrap">
+    <a class="brand" href="../"><img src="../mark.svg" alt="" width="37" height="37">Offcut</a>
+    <span class="divider"></span><span class="tagline">Partner demo</span>
+    <nav><a href="../">← Back to planner</a></nav>
+  </div></header>
+  <main class="wrap partner">
+    <div class="intro"><div class="eyebrow"><span class="dot"></span>Partner demo · Read-only</div>
+      <h1>Price a shelf kit.</h1>
+      <p>A second site can borrow the planner without opening your workshop. This example uses a separate cut list and a single shared tool.</p>
+    </div>
+    <div class="pair">
+      <form class="panel" id="kit">
+        <h2>Floating shelves</h2>
+        <div class="fields">
+          <label>Width (mm)<input type="number" value="620" min="1" max="5000" name="w" required></label>
+          <label>Depth (mm)<input type="number" value="290" min="1" max="5000" name="h" required></label>
+          <label>Qty<input type="number" value="4" min="1" max="32" name="q" required></label>
+        </div>
+        <h3>Available material</h3>
+        <p>1220 × 610 mm sheets at $38 each. A 3 mm saw kerf with rotation locked.</p>
+        <label class="check"><input type="checkbox" name="reuse" checked>Include one 635 × 600 mm remnant</label>
+        <details>
+          <summary>Inspect the request</summary>
+          <label>Offcut site folder<input id="base" type="url" required></label>
+          <pre id="payload"></pre>
+        </details>
+        <p class="hint">Request a quote from <b id="origin"></b> using only these dimensions and prices.</p>
+        <button class="solid" id="quote">Request quote →</button>
+      </form>
+      <section class="panel quote" aria-live="polite">
+        <div id="art"></div>
+        <div id="receipt"><h2>Ready to estimate</h2><p>Compare new sheets with a leftover panel using the action bridge.</p></div>
+      </section>
+    </div>
+    <footer><a href="./client.js">View the reusable client ↗</a><a href="../offcut.network.json">Inspect the network ↗</a></footer>
+  </main>
+  <script type="module" src="partner.js"></script>
+</body></html>

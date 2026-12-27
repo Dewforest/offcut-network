@@ -1,0 +1,10 @@
+{
+  "name": "offcut-planner",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/solver.test.mjs",
+    "browser": "node tests/browser.mjs"
+  },
+  "devDependencies": { "playwright": "1.58.2" }
+}

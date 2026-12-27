@@ -1,0 +1,89 @@
+1
+00:00:00,000 --> 00:00:05,081
+Ten panels. Two new sheets. Can the scraps on
+the rack cut that $168 bill in half?
+
+2
+00:00:05,081 --> 00:00:10,082
+Select a part to locate it on the sheet. These
+sides are 640 by 410 millimetres.
+
+3
+00:00:10,082 --> 00:00:14,584
+In optional chat, I’ve connected a local
+language model to the browser network.
+
+4
+00:00:14,584 --> 00:00:21,586
+The model calls the job reader. Its answer
+matches the stock dimensions and $84 unit price.
+
+5
+00:00:21,587 --> 00:00:27,088
+Now I’ll compare offcuts without a model key.
+Width follows the grain. Each cut loses 3 mm.
+
+6
+00:00:27,088 --> 00:00:32,591
+What if the first offcut is only 1,200 mm wide?
+Let’s try the smaller piece.
+
+7
+00:00:32,591 --> 00:00:37,593
+Both estimates still need two new sheets. I can
+decline without changing the layout.
+
+8
+00:00:37,593 --> 00:00:42,592
+With a 1,320 mm offcut, both sides can fit end
+to end, including the saw kerf.
+
+9
+00:00:42,592 --> 00:00:47,594
+One new sheet and two offcuts. That saves $84
+and raises material yield to 81.7%.
+
+10
+00:00:47,594 --> 00:00:54,094
+The stock scout compares layouts. A cut auditor
+replays all 17 cuts before I approve.
+
+11
+00:00:54,094 --> 00:00:59,596
+The approved layout now puts both sides on the
+first offcut and both dividers on the second.
+
+12
+00:00:59,596 --> 00:01:05,596
+Each cut identifies a live rectangle, a
+reference edge and the length to keep.
+
+13
+00:01:05,596 --> 00:01:11,097
+Export the print layout, ordered CSV or a JSON
+file for another verifier to replay.
+
+14
+00:01:11,097 --> 00:01:16,597
+A shelf configurator can borrow one read-only
+tool without seeing my workshop.
+
+15
+00:01:16,597 --> 00:01:21,599
+The bridge prices four shelves at $38 with one
+remnant. It exposes only quote_parts.
+
+16
+00:01:21,599 --> 00:01:26,600
+Take that remnant away and the same kit needs
+$76 in new sheets.
+
+17
+00:01:26,600 --> 00:01:32,602
+Back at the bench, the original job is intact.
+Ten verified panels, one less sheet to buy.
+
+18
+00:01:32,602 --> 00:01:37,040
+Offcut turns a pile of leftovers into a plan you
+can inspect, approve and share.

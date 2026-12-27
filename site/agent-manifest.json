@@ -1,0 +1,44 @@
+{
+  "brand": "Offcut",
+  "networks": [{
+    "name": "offcut",
+    "front_man": "bench_manager",
+    "hocon": "./offcut.network.json",
+    "description": "Plan a workshop cut list against new sheets and reclaimed stock, verify the cuts and approve a layout. Partner sites can price their own rectangular parts without sharing a workshop.",
+    "tags": ["woodworking", "reuse", "material-planning"],
+    "sample_queries": [
+      "Can I buy fewer sheets for this project? Compare both costs and verify the cheaper layout.",
+      "Which pieces go on which offcut? Show the kerf loss.",
+      "Switch to the verified reuse plan, if it saves money.",
+      "Quote two 600 by 400 mm panels using a $45 sheet of 1200 by 800, 3 mm kerf and a single 610 by 410 offcut. Keep grain locked."
+    ]
+  }],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": { "mode": "closed", "deny_origins": [], "note": "No outgoing peers. Incoming partner networks can use only the stateless quotation bridge." },
+  "theme": { "primary": "#174e40" },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [{ "network": "offcut", "front_man": "bench_manager", "aliases": ["offcut", "bench_manager"], "url": "offcut" }],
+    "imports": [],
+    "link_updates": { "mode": "browser-local" }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": ["read_job", "compare_options", "verify_layout", "adopt_plan", "quote_parts"]
+  }
+}

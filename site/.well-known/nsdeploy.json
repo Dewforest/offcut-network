@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "offcut",
+      "front_man": "bench_manager",
+      "aliases": [
+        "offcut",
+        "bench_manager"
+      ],
+      "url": "offcut"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

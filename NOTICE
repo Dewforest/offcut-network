@@ -1,0 +1,15 @@
+Offcut
+Copyright 2026 Offcut contributors
+Licensed under the Apache License, Version 2.0.
+
+This distribution includes the browser runtime and action bridge entry page
+from cognizant-ai-labs/agentic-web, revision
+a5efcf59148eebb7f37a97874532f9f6d03637df, under Apache 2.0.
+https://github.com/cognizant-ai-labs/agentic-web
+
+The runtime directory is an unmodified copy of skills/agentify-website/runtime.
+It includes the upstream nsDeploy attribution, change notes and license.
+The bridge HTML is from examples/marrow_point_pizza_agentified/bridge/.
+The workshop interface, solver, verifier, action handlers, network, local
+policy, partner client, demo and tests are additions for Offcut.
+No model weights, provider credentials or third-party recordings are included.

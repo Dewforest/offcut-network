@@ -1,0 +1,11 @@
+PASS · subfolder boot, five registered actions, chat and measured stock
+PASS · part location, selectable diagram and cut navigation
+PASS · three-agent graph and five traced reads or handoffs, refusal leaves no saved job
+PASS · explicit approval, saved layout, reload and stale revision refusal
+PASS · 17-cut CSV, print file and independently replayed JSON
+PASS · inventory editing, price, infeasible part, text escaping, deletion and reset
+PASS · six viewport sizes, mobile approval and model controls
+PASS · second origin quotes $38 vs $76 and cannot read the open job
+PASS · invalid graph, cyclic delegation and exhausted remote budget refused
+PASS · peer delegation after consent, private context denied, caller router preserved, unknown network and denied origin rejected
+PASS · no publisher auth headers, uncaught errors or external requests
