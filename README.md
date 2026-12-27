@@ -2,7 +2,7 @@
 
 **Can the wood on the rack save a trip for another sheet?** Offcut compares two ways to cut the same panels. It shows what fits on each board, checks every cut and asks before changing the plan.
 
-[Open the planner](https://dewforest.github.io/offcut-network/site/) · [Try the partner tool](https://dewforest.github.io/offcut-network/site/partner/) · [Watch the 97-second narrated demo](https://dewforest.github.io/offcut-network/watch/) · [YouTube with captions](https://www.youtube.com/watch?v=ilf_7y20N6Q) · [Read the verification notes](TESTING.md)
+[Open the planner](https://dewforest.github.io/offcut-network/site/) · [Try the partner tool](https://dewforest.github.io/offcut-network/site/partner/) · [Watch the 97-second narrated demo](https://dewforest.github.io/offcut-network/watch/) · [Narrated video on YouTube](https://www.youtube.com/watch?v=u01nG0tgQDg) · [Read the verification notes](TESTING.md)
 
 The [narrated MP4](watch/Offcut-narrated.mp4) pairs a browser recording with AI-generated English speech and [timed captions](watch/Offcut-narrated.en.srt). The [original recording](submission/Offcut-demo.mp4) has captions only.
 
