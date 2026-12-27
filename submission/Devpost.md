@@ -34,6 +34,8 @@ A small local model initially confused a panel width with a sheet width. The job
 4. Open the [partner demo](https://dewforest.github.io/offcut-network/site/partner/), request a quote, clear the remnant and request another quote.
 5. Optional model test. Choose **Ask agent**, set up a tool-capable provider, then ask “What are the exact current dimensions and prices of one new sheet in my current workshop job? Use the website_read_job tool before answering.”
 
+The recording shows the original chat dialog. The published version opens chat above the planner and keeps it open when saving model settings.
+
 ## Built with
 
 Browser JavaScript, SVG, JSON Schema, the Cognizant Agentic Web reference runtime, Playwright, a custom guillotine packing search and an independent geometric verifier. Development used AI coding assistance. The reference runtime and bridge HTML are credited in the [source notice](https://github.com/Dewforest/offcut-network/blob/main/NOTICE).

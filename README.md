@@ -31,7 +31,9 @@ python3 serve.py
 
 Open [the local workbench](http://127.0.0.1:48124/). No account, model key or build step is needed for the planner, agent comparison, partner quote or exports. Changes persist in this tab's session storage.
 
-**Ask agent** is optional free-form model chat. Open the model settings, pick a supported provider or set a compatible router and tool-capable model, and use your own credentials. The reference runtime saves profiles in browser storage. The selected provider receives messages and requested tool results, including dimensions and prices. Provider charges may apply. Use a trusted, separate origin when handling real credentials. The local comparison needs no provider.
+**Ask agent** opens an optional chat panel above the planner. The [recording](submission/Offcut-demo.mp4) shows the earlier pop-up. You can edit and export cuts while chat loads. Open the model settings, pick a supported provider or set a compatible router and tool-capable model, and use your own credentials. Saving settings reloads the page with chat still open.
+
+The reference runtime saves profiles in browser storage. The selected provider receives messages and requested tool results, including dimensions and prices. Provider charges may apply. Use a trusted, separate origin when handling real credentials. The local comparison needs no provider.
 
 ## How the agents work
 

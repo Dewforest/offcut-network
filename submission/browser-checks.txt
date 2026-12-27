@@ -1,4 +1,4 @@
-PASS · subfolder boot, five registered actions, chat and measured stock
+PASS · subfolder boot, delayed chat, reload, close, failed module recovery and five actions
 PASS · part location, selectable diagram and cut navigation
 PASS · three-agent graph and five traced reads or handoffs, refusal leaves no saved job
 PASS · explicit approval, saved layout, reload and stale revision refusal
