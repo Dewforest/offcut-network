@@ -2,7 +2,7 @@
 
 **A browser agent that checks the scrap rack before you buy another sheet.**
 
-[Open Offcut](https://dewforest.github.io/offcut-network/site/) · [Source](https://github.com/Dewforest/offcut-network) · [Partner demo](https://dewforest.github.io/offcut-network/site/partner/) · [Reusable client](https://github.com/Dewforest/offcut-network/blob/main/site/partner/client.js)
+[Open Offcut](https://dewforest.github.io/offcut-network/site/) · [Watch the demo on YouTube](https://www.youtube.com/watch?v=ilf_7y20N6Q) · [Source](https://github.com/Dewforest/offcut-network) · [Partner demo](https://dewforest.github.io/offcut-network/site/partner/) · [Reusable client](https://github.com/Dewforest/offcut-network/blob/main/site/partner/client.js)
 
 ## Inspiration
 
