@@ -2,7 +2,7 @@
 
 **A browser agent that checks the scrap rack before you buy another sheet.**
 
-[Open Offcut](https://dewforest.github.io/offcut-network/site/) · [Narrated demo and transcript](https://dewforest.github.io/offcut-network/watch/) · [Narrated video on YouTube](https://www.youtube.com/watch?v=u01nG0tgQDg) · [Source](https://github.com/Dewforest/offcut-network) · [Partner demo](https://dewforest.github.io/offcut-network/site/partner/) · [Reusable client](https://github.com/Dewforest/offcut-network/blob/main/site/partner/client.js)
+[Open Offcut](https://dewforest.github.io/offcut-network/site/) · [Source](https://github.com/Dewforest/offcut-network) · [Partner demo](https://dewforest.github.io/offcut-network/site/partner/) · [Reusable client](https://github.com/Dewforest/offcut-network/blob/main/site/partner/client.js)
 
 ## Inspiration
 
@@ -34,7 +34,7 @@ A small local model initially confused a panel width with a sheet width. The job
 4. Open the [partner demo](https://dewforest.github.io/offcut-network/site/partner/), request a quote, clear the remnant and request another quote.
 5. Optional model test. Choose **Ask agent**, set up a tool-capable provider, then ask “What are the exact current dimensions and prices of one new sheet in my current workshop job? Use the website_read_job tool before answering.”
 
-The demo uses real browser footage. The narration is AI-generated. The recording shows the original chat dialog. The published version opens chat above the planner and keeps it open when saving model settings.
+The original browser recording shows the earlier chat dialog. The published version opens chat above the planner and keeps it open when saving model settings.
 
 ## Built with
 
@@ -43,3 +43,9 @@ Browser JavaScript, SVG, JSON Schema, the Cognizant Agentic Web reference runtim
 ## Next steps
 
 Test the export with real community shops and add optional edge trimming and defect zones. Today’s search works on measured, usable rectangles of one material and thickness. The layout is a planning aid and cannot evaluate machine or material condition.
+
+---
+
+## Video field · preparation note only
+
+The [challenge page](https://cognizant-agenticweb.devpost.com/) requires the entrant's own explanation and excludes AI-generated explanations. The [official rules](https://cognizant-agenticweb.devpost.com/rules) recommend an entrant explanation in section 4. The [existing YouTube preview](https://www.youtube.com/watch?v=u01nG0tgQDg) uses synthetic speech. Leave the video field open until the entrant records a personal walkthrough. Replace any preview URL there with the new public YouTube link. See the [submission checklist](Submission-checklist.md).

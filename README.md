@@ -2,9 +2,11 @@
 
 **Can the wood on the rack save a trip for another sheet?** Offcut compares two ways to cut the same panels. It shows what fits on each board, checks every cut and asks before changing the plan.
 
-[Open the planner](https://dewforest.github.io/offcut-network/site/) · [Try the partner tool](https://dewforest.github.io/offcut-network/site/partner/) · [Watch the 97-second narrated demo](https://dewforest.github.io/offcut-network/watch/) · [Narrated video on YouTube](https://www.youtube.com/watch?v=u01nG0tgQDg) · [Read the verification notes](TESTING.md)
+[Open the planner](https://dewforest.github.io/offcut-network/site/) · [Try the partner tool](https://dewforest.github.io/offcut-network/site/partner/) · [Watch the 97-second preview](https://dewforest.github.io/offcut-network/watch/) · [YouTube preview](https://www.youtube.com/watch?v=u01nG0tgQDg) · [Read the verification notes](TESTING.md)
 
-The [narrated MP4](watch/Offcut-narrated.mp4) pairs a browser recording with AI-generated English speech and [timed captions](watch/Offcut-narrated.en.srt). The [original recording](submission/Offcut-demo.mp4) has captions only.
+The [preview](watch/Offcut-narrated.mp4) pairs a real browser recording with AI-generated English speech and [timed captions](watch/Offcut-narrated.en.srt). The [original recording](submission/Offcut-demo.mp4) has captions only.
+
+The [challenge page](https://cognizant-agenticweb.devpost.com/) requires the entrant to explain the project without AI-generated narration. The [official rules](https://cognizant-agenticweb.devpost.com/rules) recommend an entrant explanation in section 4. The [submission checklist](submission/Submission-checklist.md) reserves the final video field for a public YouTube recording with the entrant's own explanation.
 
 ![Record console layout after the reuse plan is approved](submission/03-layout.png)
 

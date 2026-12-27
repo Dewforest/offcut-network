@@ -1,12 +1,14 @@
 # Offcut · English voiceover
 
-The [narrated edition](https://dewforest.github.io/offcut-network/watch/) has synthetic English speech and its own [transcript](../watch/Offcut-narrated.en.srt). The guide below is for recording a personal version over the [original silent MP4](Offcut-demo.mp4) with its [original captions](Offcut.en.srt).
+The [preview](https://dewforest.github.io/offcut-network/watch/) has synthetic English speech and its own [transcript](../watch/Offcut-narrated.en.srt). The [challenge page](https://cognizant-agenticweb.devpost.com/) requires a personal explanation and excludes AI-generated explanations. Section 4 of the [official rules](https://cognizant-agenticweb.devpost.com/rules) recommends an explanation by the entrant.
+
+Use these scenes as timing cues. Explain the decisions in your own words and voice over the [silent MP4](Offcut-demo.mp4) or a fresh browser recording. Check the [original captions](Offcut.en.srt) against the final cut. Upload your version to YouTube as **Public** and replace any preview link in the submission with the new URL.
 
 | Time | Scene | Suggested narration |
 | --- | --- | --- |
 | 00:00 | Job | Ten panels. Two new sheets. Can the scraps on the rack cut that $168 bill in half? |
 | 00:05 | Job | Select a part to locate it on the sheet. These sides are 640 by 410 millimetres. |
-| 00:10 | Model | In optional chat, I’ve connected a local language model to the browser network. |
+| 00:10 | Model | Optional chat connects a local language model to the browser network. |
 | 00:14 | Model | The model calls the job reader. Its answer matches the stock dimensions and $84 unit price. |
 | 00:21 | Stock | Now I’ll compare offcuts without a model key. Width follows the grain. Each cut loses 3 mm. |
 | 00:27 | Stock | What if the first offcut is only 1,200 mm wide? Let’s try the smaller piece. |
