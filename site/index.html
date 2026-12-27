@@ -21,11 +21,21 @@
       <span class="divider"></span><span class="tagline">Cut planner</span>
       <nav>
         <button class="plain" id="guide" aria-label="How it works"><i data-icon="info"></i><span>How it works</span></button>
-        <button class="subtle" id="ask" aria-controls="assistant" aria-haspopup="dialog" aria-busy="true" disabled><i data-icon="chat"></i><span aria-live="polite">Loading chat…</span></button>
-        <button class="solid" id="export"><i data-icon="export"></i>Export <span>plan</span></button>
+        <button class="subtle" id="ask" aria-controls="assistant" aria-expanded="false" aria-busy="true" disabled><i data-icon="chat"></i><span aria-live="polite">Loading chat…</span></button>
+        <button class="solid" id="export" aria-haspopup="dialog" disabled><i data-icon="export"></i>Export <span>files</span></button>
       </nav>
     </div>
   </header>
+  <section id="assistant" hidden tabindex="-1" aria-label="Offcut agent chat">
+    <div class="assistant-bar">
+      <div><b>Ask about this job</b> · Optional model chat<br>
+        <small>Your provider receives messages and requested dimensions. Keys save in this browser. Compare model answers with the verified values below.</small>
+      </div>
+      <button class="plain square" id="close-agent" aria-label="Close assistant"><i data-icon="close"></i></button>
+    </div>
+    <div id="receipt-bar"></div>
+    <div id="agent-app"><p role="status">Loading your model settings and workshop tools…</p></div>
+  </section>
   <main class="wrap">
     <section id="summary" class="summary"></section>
     <section class="bench">
@@ -49,16 +59,6 @@
   </main>
   <dialog id="edit"></dialog>
   <dialog id="approval" aria-labelledby="decisionTitle"></dialog>
-  <dialog id="assistant" aria-label="Offcut agent chat">
-    <div class="assistant-bar">
-      <div><b>Ask about this job</b> · Optional model chat<br>
-        <small>Your provider receives messages and requested dimensions. Keys save in this browser. Compare model answers with the verified values below.</small>
-      </div>
-      <button class="plain square" id="close-agent" aria-label="Close assistant"><i data-icon="close"></i></button>
-    </div>
-    <div id="receipt-bar"></div>
-    <div id="agent-app"></div>
-  </dialog>
   <div role="status" id="toast" hidden></div>
   <script type="module" src="./app.js"></script>
   <script type="module" id="chat-module" src="./chat.js"></script>

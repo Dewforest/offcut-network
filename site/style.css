@@ -158,7 +158,9 @@ input[type=checkbox] {accent-color:var(--pine);width:17px;height:17px}
 #approval details[open] {background:var(--paper);padding:10px;border-radius:8px}
 #approval details p {margin-top:8px}
 .scope {overflow-wrap:anywhere}
-#assistant {width:min(1180px,92vw);padding:0;max-height:94dvh}
+#assistant {width:min(1180px,92vw);margin:20px auto 0;overflow:hidden;background:white;border:1px solid var(--line);border-radius:18px;box-shadow:0 6px 24px #04261b14}
+#assistant:focus-visible {outline:2px solid var(--pine);outline-offset:3px}
+#agent-app>p,#agent-app>button {margin:20px}
 .assistant-bar {background:var(--paper);padding:15px 22px}
 .assistant-bar small {color:var(--muted)}
 #agent-app {height:min(670px,70dvh);--ns-primary:#155846;--ns-accent:#155846;--ns-fg:#1c332b;--ns-border:#d4dfd1;--ns-panelbg:#f9faf6}

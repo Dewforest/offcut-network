@@ -288,8 +288,27 @@ function exportPlan() {
 }
 
 document.querySelectorAll('[data-icon]').forEach(i=>i.outerHTML=icon(i.dataset.icon));
-ask.onclick=()=>assistant.showModal();
-el('#close-agent').onclick=()=>assistant.close();
+// Saving model settings reloads the document. Keep the conversation panel
+// in view for this tab without copying any provider or message data.
+const chatOpen='offcut.chat.open';
+function showChat(open) {
+  assistant.hidden=!open;
+  ask.setAttribute('aria-expanded',String(open));
+  if (open) {
+    sessionStorage.setItem(chatOpen,'1');
+    assistant.scrollIntoView({block:'nearest'});
+    assistant.focus({preventScroll:true});
+  } else {
+    sessionStorage.removeItem(chatOpen);
+    ask.focus();
+  }
+}
+ask.onclick=()=>showChat(assistant.hidden);
+el('#close-agent').onclick=()=>showChat(false);
+assistant.addEventListener('keydown',event=>{
+  if (event.key==='Escape' && !event.defaultPrevented) showChat(false);
+});
+if (sessionStorage.getItem(chatOpen)==='1') showChat(true);
 el('#export').onclick=exportPlan;
 el('#reset').onclick=()=>show('Restore the sample?','<p>This replaces this tab’s project and saved offcuts.</p>',
   ()=>replace({...structuredClone(example),title:'Record console',mode:'fresh'}),'Restore sample');

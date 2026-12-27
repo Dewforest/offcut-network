@@ -53,15 +53,41 @@ async function exportFile(selector) {
 }
 
 try {
-  await p.goto(publisher.url);
+  // Keep the manifest in flight until the cut planner has rendered.
+  let releaseManifest;
+  const manifest=new Promise(resolve=>{ releaseManifest=resolve; });
+  await p.route(publisher.url+'agent-manifest.json',async route=>{
+    await manifest;
+    return route.continue();
+  },{times:1});
+  await p.goto(publisher.url,{waitUntil:'domcontentloaded'});
+  await p.waitForSelector('#export:enabled');
+  assert.ok(await p.locator('#ask').isDisabled());
+  releaseManifest();
   await p.waitForSelector('#ns-key',{state:'attached'});
   assert.match(await text('.stats'),/\$168/);
   assert.deepEqual(await p.locator('[data-piece]').count(),4);
   await p.click('#ask');
   assert.match(await text('#agent-app'),/5 website actions connected/);
   assert.match(await text('#receipt-bar'),/2440 × 1220 mm/);
+  // The model settings form reloads the page on save.
+  await p.reload();
+  await p.waitForSelector('#ns-key');
+  await p.focus('#ns-key');
+  await p.keyboard.press('Escape');
+  assert.ok(await p.locator('#assistant').isHidden());
+  await p.reload();
+  await p.waitForSelector('#ask:enabled');
+  assert.ok(await p.locator('#assistant').isHidden());
+  await p.route(publisher.url+'chat.js',route=>route.abort(),{times:1});
+  await p.reload();
+  await p.click('#ask');
+  assert.match(await text('#agent-app'),/Chat could not load/);
+  assert.ok(await p.locator('#export').isEnabled());
+  await p.click('#agent-app button');
+  await p.waitForSelector('#ns-key');
   await p.click('#close-agent');
-  console.log('PASS · subfolder boot, five registered actions, chat and measured stock');
+  console.log('PASS · subfolder boot, delayed chat, reload, close, failed module recovery and five actions');
   await p.click('[data-locate="1"]');
   assert.equal(await text('.tabs .active'),'Sheet 2');
   await p.click('[data-piece="B2"]');
